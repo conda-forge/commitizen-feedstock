@@ -1,5 +1,5 @@
 {% set name = "commitizen" %}
-{% set version = "4.20.5" %}
+{% set version = "4.20.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/commitizen-{{ version }}.tar.gz
-  sha256: 18231276395f24feb40c76d438493cbf8e33d1dfcf2f182af5b09eb705e1fc94
+  sha256: a1870eb4354ae8bce445e47dfb845be298696a766380e1b635f91c61ca0b03d7
 
 build:
   entry_points:
@@ -39,10 +39,10 @@ requirements:
     - jinja2 >=2.10.3
     - pyyaml >=3.8
     - argcomplete <3.10,>=1.12.1
-    - typing_extensions <5.0.0,>=4.0.1  # [py<311]
+    - typing_extensions <5.0.0,>=4.0.1
     - charset-normalizer <4,>=2.1.0
     - deprecated <4,>=1.2.13
-    - importlib-metadata <8.7.0,>=8.0.0  # [py<310]
+    - importlib-metadata <8.7.0,>=8.0.0
 
 test:
   imports:
