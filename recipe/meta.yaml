@@ -1,5 +1,5 @@
 {% set name = "commitizen" %}
-{% set version = "4.20.2" %}
+{% set version = "4.20.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/commitizen-{{ version }}.tar.gz
-  sha256: 38b63b358ca530354324e5fc2298b50e853b05cc8cd5766b29ae347edbbee8f1
+  sha256: 18231276395f24feb40c76d438493cbf8e33d1dfcf2f182af5b09eb705e1fc94
 
 build:
   entry_points:
